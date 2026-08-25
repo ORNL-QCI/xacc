@@ -219,7 +219,7 @@ if (XACC_DEPS_EXTERNAL)
 endif()
 if(NOT spdlog_FOUND)
   # Create an interface target to the vendored spdlog
-  set(SPDLOG_INCLUDE_DIR "${SPDLOG_TARGET_INC_DIR}")
+  set(SPDLOG_INCLUDE_DIR "${PROJECT_SOURCE_DIR}/tpls/spdlog/include")
   add_library(spdlog::spdlog INTERFACE IMPORTED)
   target_include_directories(spdlog::spdlog INTERFACE
     "${PROJECT_SOURCE_DIR}/tpls/spdlog/include"
